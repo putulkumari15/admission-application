@@ -1,0 +1,115 @@
+/* Faculty Home Container */
+.faculty-home {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+    margin-left: 250px; /* Leaves space for the sidebar */
+    min-height: 100vh; /* Ensures full height */
+    transition: margin-left 0.3s ease-in-out;
+}
+
+/* Adjust for smaller sidebar (if applicable) */
+@media (max-width: 1024px) {
+    .faculty-home {
+        margin-left: 220px; /* Adjust based on sidebar width */
+    }
+}
+
+@media (max-width: 768px) {
+    .faculty-home {
+        margin-left: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .faculty-home {
+        margin-left: 0; /* Sidebar will likely be hidden in mobile view */
+    }
+}
+
+/* Dashboard Title */
+.faculty-home h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Card Container */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual Card */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+    cursor: pointer;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .card-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%; /* Cards take up more space on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .faculty-home h1 {
+        font-size: 1.5rem;
+    }
+
+    .card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .card h2 {
+        font-size: 1.3rem;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+}

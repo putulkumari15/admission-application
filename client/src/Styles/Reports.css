@@ -1,0 +1,133 @@
+.reports {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Filter Section */
+  .filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  .date-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .date-container label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #444;
+  }
+  
+  .date-input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 140px;
+  }
+  
+  /* Buttons */
+  .filter-btn, .reset-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s ease;
+  }
+  
+  .filter-btn {
+    background: #365372;
+    color: white;
+  }
+  
+  .reset-btn {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .filter-btn:hover {
+    background: #365372;
+  }
+  
+  .reset-btn:hover {
+    background: #c82333;
+  }
+  
+  /* Loading animation */
+  .spin {
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* Report Table */
+  .report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .report-table th, .report-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .report-table th {
+    background: #365372;
+    color: white;
+  }
+  
+  .report-table tbody tr:hover {
+    background: #f1f1f1;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .filter {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .filter-btn, .reset-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  
+    .date-input {
+      width: 100%;
+    }
+  
+    .report-table th, .report-table td {
+      padding: 8px;
+      font-size: 14px;
+    }
+  }
+  

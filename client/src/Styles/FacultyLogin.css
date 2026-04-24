@@ -1,0 +1,116 @@
+/* Container for the login/register form */
+.faculty-login-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.faculty-login-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3d58; /* Dark Blue */
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #1e3d58; /* Dark Blue */
+}
+
+/* Input Fields */
+input[type="email"],
+input[type="password"],
+input[type="text"],
+input[type="tel"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #b3c7d6; /* Light Gray Blue Border */
+  background-color: #f5f7fa; /* Light Background Color */
+  color: #333;
+}
+
+/* Button Styles */
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Register Button (Blue) */
+.register-btn {
+  background-color: #007bff; /* Bright Blue */
+}
+
+.register-btn:hover {
+  background-color: #0056b3; /* Darker Blue on Hover */
+}
+
+/* Login Button (Red) */
+.login-btn {
+  background-color: #ff4d4d; /* Bright Red */
+}
+
+.login-btn:hover {
+  background-color: #cc3333; /* Darker Red on Hover */
+}
+
+/* Success Message */
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Error Message */
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Toggle Link between login and register */
+.toggle-link {
+  color: #007bff; /* Blue color for the link */
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Forgot Password Link */
+.forgot-password-link {
+  color: #ff4d4d; /* Red color for the link */
+  cursor: pointer;
+  text-decoration: underline;
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Add more style adjustments if needed */

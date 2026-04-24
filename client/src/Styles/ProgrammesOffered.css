@@ -1,0 +1,86 @@
+/* ProgrammesOffered.css */
+
+/* Center the text of the h1 */
+.programme-container h1 {
+    text-align: center;
+    color: #333; /* Set the color of the title */
+  }
+  
+  /* General styles for the container */
+  .programme-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Styling for the programme list */
+  .programme-list {
+    padding: 0;
+    list-style-type: none;
+    display: flex; /* Use Flexbox to arrange items */
+    flex-wrap: wrap; /* Allow items to wrap to the next line if needed */
+    gap: 20px; /* Add space between items */
+    justify-content: space-between;
+  }
+  
+  /* Individual programme item */
+  .programme-item {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    width: 45%; /* Set width to make items align side-by-side */
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+    justify-content: space-between; /* Push the button to the bottom */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add subtle shadow */
+    background-color: navy; /* Light background color */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover effect */
+    height: auto; /* Allow height to adjust based on content */
+    color: white;
+  }
+  
+ 
+  
+  /* Paragraph text color for individual programme items */
+  .programme-item p {
+    color: white; /* Set a different color for the programme description (e.g., dark gray) */
+    font-size: 14px; /* Adjust the font size for the description */
+    line-height: 1.6; /* Adjust line height for better readability */
+  }
+  
+  /* Hover effect for programme item */
+  .programme-item:hover {
+    transform: translateY(-5px); /* Slight lift on hover */
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+  }
+  
+  /* Styling for the Apply button */
+  .apply-button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-end; /* Align button to the bottom-right */
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Hover effect for Apply button */
+  .apply-button:hover {
+    background-color: #45a049;
+  }
+  
+  /* Media query for smaller screens */
+  @media (max-width: 768px) {
+    /* Stack the items vertically on smaller screens */
+    .programme-list {
+      flex-direction: column;
+    }
+  
+    /* Adjust programme-item width to 100% for small screens */
+    .programme-item {
+      width: 100%;
+      height: auto; /* Allow height to adjust based on content */
+    }
+  }
+  

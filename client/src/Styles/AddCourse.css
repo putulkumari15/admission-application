@@ -1,0 +1,85 @@
+/* Main container with a modern box shadow */
+.course-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* Heading styling */
+h3 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Form group with structured layout */
+.form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+/* Labels with improved readability */
+label {
+  display: block;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+/* Required field indication */
+.required {
+  color: red;
+  margin-left: 5px;
+}
+
+/* Input and Textarea fields */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #f8f9fa;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Input focus effect */
+input:focus, textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0px 0px 6px rgba(0, 123, 255, 0.4);
+  background: #fff;
+}
+
+/* Textarea height improvement */
+textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+/* Submit button with hover effect */
+.submit-btn {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+  text-transform: uppercase;
+}
+
+/* Hover effect for button */
+.submit-btn:hover {
+  background: linear-gradient(45deg, #0056b3, #004494);
+  box-shadow: 0px 4px 10px rgba(0, 91, 187, 0.3);
+  transform: scale(1.02);
+}

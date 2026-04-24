@@ -1,0 +1,35 @@
+.guidelines-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #2c3e50;
+  }
+  
+  hr {
+    margin: 10px 0 20px;
+    border: none;
+    border-top: 2px solid #bdc3c7;
+  }
+  
+  .guideline-section {
+    margin-bottom: 20px;
+  }
+  
+  .guideline-section h2 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+  }
+  
+  .guideline-section p, .guideline-section ul {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  .guideline-section ul {
+    list-style: disc;
+    padding-left: 20px;
+  }
+  

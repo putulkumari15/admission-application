@@ -1,0 +1,65 @@
+/* General styles for the eligibility container */
+.eligibility-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9; /* Light background color for the container */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow around the container */
+  margin-top: 20px;
+}
+
+/* Styling for the main title (Eligibility Criteria) */
+.eligibility-container h1 {
+  text-align: center;
+  color: #333;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* Styling for each program box */
+.eligibility-container h2 {
+  background-color: #4CAF50; /* Green background for program titles */
+  color: white; /* White text */
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* List and paragraph styling for the eligibility details */
+.eligibility-container ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.eligibility-container ul li {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Box for each program's eligibility criteria */
+.eligibility-container p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* Individual program eligibility box */
+.eligibility-box {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+/* Hover effect for program eligibility boxes */
+.eligibility-box:hover {
+  transform: translateY(-5px); /* Slight lift effect on hover */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+}

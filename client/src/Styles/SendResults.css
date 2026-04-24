@@ -1,0 +1,64 @@
+.send-results-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.send-results-title {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.send-results-form {
+    text-align: left;
+}
+
+.send-results-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.send-results-form input,
+.send-results-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.send-results-form input:focus,
+.send-results-form select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.submit-result-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+
+.submit-result-btn:hover {
+    background-color: #0056b3;
+}
+
+.send-results-message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: red;
+}
